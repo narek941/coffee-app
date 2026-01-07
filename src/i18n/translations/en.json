@@ -1,0 +1,76 @@
+{
+  "common": {
+    "all": "All",
+    "loading": "Loading...",
+    "error": "Error",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close"
+  },
+  "home": {
+    "forYou": "For You",
+    "newItems": "New Items",
+    "worthTrying": "Worth Trying",
+    "noProducts": "No products in this category",
+    "location": "Posloma Place • until 10:00"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Cart is empty",
+    "total": "Total",
+    "checkout": "Checkout",
+    "browseMenu": "Browse Menu",
+    "items": "items",
+    "item": "item",
+    "proceedToCheckout": "Proceed to Checkout"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "nutritionalInfo": "Nutritional Information",
+    "composition": "Composition",
+    "size": "Size",
+    "customizations": "Customizations",
+    "caffeine": "Caffeine",
+    "calories": "Energy",
+    "proteins": "Proteins",
+    "fats": "Fats",
+    "carbs": "Carbs",
+    "ingredients": "Ingredients",
+    "icedVersion": "Iced Version",
+    "healthyAddons": "Healthy Add-ons",
+    "cheeseFoam": "Cheese Foam & Mousse",
+    "mg": "mg",
+    "kcal": "kcal",
+    "g": "g"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "pickup": "Pickup",
+    "paymentMethod": "Payment Method",
+    "placeOrder": "Place Order"
+  },
+  "profile": {
+    "title": "Profile",
+    "orders": "Orders",
+    "settings": "Settings",
+    "logout": "Logout",
+    "signIn": "Sign In",
+    "signInPrompt": "Please sign in to view your profile",
+    "logoutConfirm": "Are you sure you want to sign out?"
+  },
+  "orders": {
+    "title": "Order History",
+    "noOrders": "You have no orders yet",
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "preparing": "Preparing",
+      "ready": "Ready",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    }
+  }
+}
+

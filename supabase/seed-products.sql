@@ -1,0 +1,216 @@
+-- Seed realistic products for coffee shop
+-- This script creates a comprehensive menu with realistic images, prices, sizes, and nutritional info
+
+-- Coffee products
+INSERT INTO products (id, name, name_hy, description, description_hy, price, category_id, category_name, image_url, sizes, customizations, nutritional_info, composition, is_active, is_featured, stock_quantity) VALUES
+  -- Espresso-based drinks
+  ('660e8400-e29b-41d4-a716-446655440001', 'Эспрессо', 'Էսպրեսո', 'Классический крепкий кофе', 'Դասական ուժեղ սրճե', 150, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=800&h=800&fit=crop', 
+   '[]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки", "3 ложки"]}'::jsonb,
+   '{"caffeine": 64, "calories": 3, "proteins": 0.1, "fats": 0, "carbs": 0}'::jsonb,
+   ARRAY['Эспрессо'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440002', 'Американо', 'Ամերիկանո', 'Эспрессо с горячей водой', 'Էսպրեսո տաք ջրով', 180, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=800&h=800&fit=crop',
+   '[{"label": "S", "volume": "200 мл", "price": 180, "price_difference": 0}, {"label": "M", "volume": "300 мл", "price": 220, "price_difference": 40}, {"label": "L", "volume": "400 мл", "price": 260, "price_difference": 80}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки", "3 ложки"]}'::jsonb,
+   '{"caffeine": 64, "calories": 5, "proteins": 0.2, "fats": 0, "carbs": 0.5}'::jsonb,
+   ARRAY['Эспрессо', 'Горячая вода'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440003', 'Капучино', 'Կապուչինո', 'Эспрессо с молочной пеной', 'Էսպրեսո կաթնային փրփուրով', 320, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=800&h=800&fit=crop',
+   '[{"label": "S", "volume": "200 мл", "price": 320, "price_difference": 0}, {"label": "M", "volume": "300 мл", "price": 380, "price_difference": 60}, {"label": "L", "volume": "400 мл", "price": 440, "price_difference": 120}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки", "3 ложки"]}'::jsonb,
+   '{"caffeine": 64, "calories": 120, "proteins": 6, "fats": 4, "carbs": 8}'::jsonb,
+   ARRAY['Эспрессо', 'Молоко коровье', 'Молочная пена'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440004', 'Латте', 'Լատտե', 'Эспрессо с большим количеством молока', 'Էսպրեսո մեծ քանակությամբ կաթով', 350, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&h=800&fit=crop',
+   '[{"label": "S", "volume": "250 мл", "price": 350, "price_difference": 0}, {"label": "M", "volume": "350 мл", "price": 420, "price_difference": 70}, {"label": "L", "volume": "450 мл", "price": 490, "price_difference": 140}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки", "3 ложки"], "extras": ["Ванильный сироп", "Карамельный сироп", "Кокосовый сироп"]}'::jsonb,
+   '{"caffeine": 64, "calories": 180, "proteins": 9, "fats": 6, "carbs": 12}'::jsonb,
+   ARRAY['Эспрессо', 'Молоко коровье'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440005', 'Флэт Уайт', 'Ֆլեթ Ուայթ', 'Двойной эспрессо с молоком', 'Կրկնակի էսպրեսո կաթով', 380, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "300 мл", "price": 380, "price_difference": 0}, {"label": "L", "volume": "400 мл", "price": 450, "price_difference": 70}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки"]}'::jsonb,
+   '{"caffeine": 128, "calories": 150, "proteins": 8, "fats": 5, "carbs": 10}'::jsonb,
+   ARRAY['Двойной эспрессо', 'Молоко коровье'],
+   true, false, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440006', 'Раф кофе', 'Ռաֆ սրճե', 'Кофе с ванильным сиропом и сливками', 'Սրճե վանիլային սիրոպով և սերուցքով', 420, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "350 мл", "price": 420, "price_difference": 0}, {"label": "L", "volume": "450 мл", "price": 500, "price_difference": 80}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое"], "sugar": ["Без сахара", "1 ложка", "2 ложки"]}'::jsonb,
+   '{"caffeine": 64, "calories": 280, "proteins": 4, "fats": 18, "carbs": 22}'::jsonb,
+   ARRAY['Эспрессо', 'Сливки', 'Ванильный сироп'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440007', 'Латте с сиропом', 'Լատտե սիրոպով', 'Латте с выбором сиропа', 'Լատտե սիրոպի ընտրությամբ', 420, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "350 мл", "price": 420, "price_difference": 0}, {"label": "L", "volume": "450 мл", "price": 490, "price_difference": 70}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки"], "extras": ["Ванильный сироп", "Карамельный сироп", "Кокосовый сироп", "Лесной орех", "Амаретто"]}'::jsonb,
+   '{"caffeine": 64, "calories": 220, "proteins": 9, "fats": 6, "carbs": 28}'::jsonb,
+   ARRAY['Эспрессо', 'Молоко коровье', 'Сироп'],
+   true, false, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440008', 'Карамельный макиато', 'Կարամելային մակիատո', 'Эспрессо с молоком и карамелью', 'Էսպրեսո կաթով և կարամելով', 450, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "350 мл", "price": 450, "price_difference": 0}, {"label": "L", "volume": "450 мл", "price": 530, "price_difference": 80}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка"]}'::jsonb,
+   '{"caffeine": 64, "calories": 250, "proteins": 9, "fats": 7, "carbs": 32}'::jsonb,
+   ARRAY['Эспрессо', 'Молоко коровье', 'Карамельный сироп'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440009', 'Кофе со льдом', 'Սառը սրճե', 'Холодный кофе со льдом', 'Սառը սրճե սառույցով', 320, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "350 мл", "price": 320, "price_difference": 0}, {"label": "L", "volume": "450 мл", "price": 380, "price_difference": 60}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки", "3 ложки"], "ice_version": true}'::jsonb,
+   '{"caffeine": 64, "calories": 15, "proteins": 0.5, "fats": 0, "carbs": 2}'::jsonb,
+   ARRAY['Эспрессо', 'Лед', 'Вода'],
+   true, false, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440010', 'Айс Латте', 'Այս Լատտե', 'Латте со льдом', 'Լատտե սառույցով', 380, '550e8400-e29b-41d4-a716-446655440001', 'Кофе', 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "350 мл", "price": 380, "price_difference": 0}, {"label": "L", "volume": "450 мл", "price": 450, "price_difference": 70}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки"], "ice_version": true, "extras": ["Ванильный сироп", "Карамельный сироп"]}'::jsonb,
+   '{"caffeine": 64, "calories": 180, "proteins": 9, "fats": 6, "carbs": 12}'::jsonb,
+   ARRAY['Эспрессо', 'Молоко коровье', 'Лед'],
+   true, true, NULL),
+
+  -- Tea products
+  ('660e8400-e29b-41d4-a716-446655440011', 'Черный чай', 'Սև թեյ', 'Классический черный чай', 'Դասական սև թեյ', 150, '550e8400-e29b-41d4-a716-446655440002', 'Чай', 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=800&fit=crop',
+   '[{"label": "S", "volume": "200 мл", "price": 150, "price_difference": 0}, {"label": "M", "volume": "300 мл", "price": 180, "price_difference": 30}, {"label": "L", "volume": "400 мл", "price": 210, "price_difference": 60}]'::jsonb,
+   '{"sugar": ["Без сахара", "1 ложка", "2 ложки", "3 ложки"], "extras": ["Лимон", "Мед"]}'::jsonb,
+   '{"caffeine": 40, "calories": 2, "proteins": 0, "fats": 0, "carbs": 0.5}'::jsonb,
+   ARRAY['Черный чай', 'Вода'],
+   true, false, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440012', 'Зеленый чай', 'Կանաչ թեյ', 'Ароматный зеленый чай', 'Բուրավետ կանաչ թեյ', 150, '550e8400-e29b-41d4-a716-446655440002', 'Чай', 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=800&fit=crop',
+   '[{"label": "S", "volume": "200 мл", "price": 150, "price_difference": 0}, {"label": "M", "volume": "300 мл", "price": 180, "price_difference": 30}, {"label": "L", "volume": "400 мл", "price": 210, "price_difference": 60}]'::jsonb,
+   '{"sugar": ["Без сахара", "1 ложка", "2 ложки"], "extras": ["Лимон", "Мед", "Мята"]}'::jsonb,
+   '{"caffeine": 25, "calories": 2, "proteins": 0, "fats": 0, "carbs": 0.3}'::jsonb,
+   ARRAY['Зеленый чай', 'Вода'],
+   true, false, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440013', 'Чай с молоком', 'Թեյ կաթով', 'Черный чай с молоком', 'Սև թեյ կաթով', 220, '550e8400-e29b-41d4-a716-446655440002', 'Чай', 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "300 мл", "price": 220, "price_difference": 0}, {"label": "L", "volume": "400 мл", "price": 260, "price_difference": 40}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки", "3 ложки"]}'::jsonb,
+   '{"caffeine": 40, "calories": 80, "proteins": 4, "fats": 3, "carbs": 6}'::jsonb,
+   ARRAY['Черный чай', 'Молоко коровье', 'Вода'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440014', 'Чай матча', 'Մաթչա թեյ', 'Традиционный японский чай матча', 'Ավանդական ճապոնական մաթչա թեյ', 450, '550e8400-e29b-41d4-a716-446655440002', 'Чай', 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "300 мл", "price": 450, "price_difference": 0}, {"label": "L", "volume": "400 мл", "price": 520, "price_difference": 70}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "sugar": ["Без сахара", "1 ложка", "2 ложки"]}'::jsonb,
+   '{"caffeine": 70, "calories": 60, "proteins": 3, "fats": 1, "carbs": 4}'::jsonb,
+   ARRAY['Матча порошок', 'Вода'],
+   true, true, NULL),
+
+  -- Desserts
+  ('660e8400-e29b-41d4-a716-446655440015', 'Чизкейк', 'Չիզքեյք', 'Классический чизкейк', 'Դասական չիզքեյք', 580, '550e8400-e29b-41d4-a716-446655440003', 'Десерты', 'https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=800&h=800&fit=crop',
+   '[]'::jsonb,
+   '{"extras": ["Ягодный соус", "Шоколадный соус", "Карамельный соус"]}'::jsonb,
+   '{"caffeine": 0, "calories": 350, "proteins": 8, "fats": 22, "carbs": 28}'::jsonb,
+   ARRAY['Творожный сыр', 'Сахар', 'Яйца', 'Печенье', 'Сливочное масло'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440016', 'Тирамису', 'Տիրամիսու', 'Итальянский десерт с кофе', 'Իտալական աղանդեր սրճով', 620, '550e8400-e29b-41d4-a716-446655440003', 'Десерты', 'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800&h=800&fit=crop',
+   '[]'::jsonb,
+   '[]'::jsonb,
+   '{"caffeine": 30, "calories": 320, "proteins": 6, "fats": 18, "carbs": 32}'::jsonb,
+   ARRAY['Маскарпоне', 'Кофе эспрессо', 'Печенье савоярди', 'Какао'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440017', 'Брауни', 'Բրաունի', 'Шоколадный брауни', 'Շոկոլադային բրաունի', 450, '550e8400-e29b-41d4-a716-446655440003', 'Десерты', 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&h=800&fit=crop',
+   '[]'::jsonb,
+   '{"extras": ["Мороженое", "Взбитые сливки"]}'::jsonb,
+   '{"caffeine": 15, "calories": 280, "proteins": 4, "fats": 16, "carbs": 35}'::jsonb,
+   ARRAY['Темный шоколад', 'Сахар', 'Яйца', 'Мука', 'Сливочное масло'],
+   true, false, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440018', 'Морковный торт', 'Գազարային տորթ', 'Торт с морковью и кремом', 'Տորթ գազարով և կրեմով', 520, '550e8400-e29b-41d4-a716-446655440003', 'Десерты', 'https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=800&h=800&fit=crop',
+   '[]'::jsonb,
+   '[]'::jsonb,
+   '{"caffeine": 0, "calories": 310, "proteins": 5, "fats": 14, "carbs": 42}'::jsonb,
+   ARRAY['Морковь', 'Мука', 'Сахар', 'Яйца', 'Сливочный сыр'],
+   true, false, NULL),
+
+  -- Pastries
+  ('660e8400-e29b-41d4-a716-446655440019', 'Круассан', 'Կրուասան', 'Свежий французский круассан', 'Թարմ ֆրանսիական կրուասան', 280, '550e8400-e29b-41d4-a716-446655440004', 'Выпечка', 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&h=800&fit=crop',
+   '[]'::jsonb,
+   '{"extras": ["Шоколад", "Миндаль", "Варенье"]}'::jsonb,
+   '{"caffeine": 0, "calories": 240, "proteins": 5, "fats": 12, "carbs": 28}'::jsonb,
+   ARRAY['Мука', 'Сливочное масло', 'Дрожжи', 'Сахар'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440020', 'Булочка с корицей', 'Կինամոնով բուլկա', 'Свежая булочка с корицей', 'Թարմ կինամոնով բուլկա', 220, '550e8400-e29b-41d4-a716-446655440004', 'Выпечка', 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&h=800&fit=crop',
+   '[]'::jsonb,
+   '[]'::jsonb,
+   '{"caffeine": 0, "calories": 320, "proteins": 6, "fats": 14, "carbs": 45}'::jsonb,
+   ARRAY['Мука', 'Корица', 'Сахар', 'Сливочное масло'],
+   true, false, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440021', 'Маффин', 'Մաֆին', 'Домашний маффин', 'Տնային մաֆին', 250, '550e8400-e29b-41d4-a716-446655440004', 'Выпечка', 'https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=800&h=800&fit=crop',
+   '[]'::jsonb,
+   '{"extras": ["Шоколадные чипсы", "Орехи", "Ягоды"]}'::jsonb,
+   '{"caffeine": 0, "calories": 350, "proteins": 6, "fats": 16, "carbs": 48}'::jsonb,
+   ARRAY['Мука', 'Сахар', 'Яйца', 'Сливочное масло', 'Разрыхлитель'],
+   true, false, NULL),
+
+  -- Sandwiches
+  ('660e8400-e29b-41d4-a716-446655440022', 'Клаб-сэндвич', 'Կլաբ սենդվիչ', 'Сэндвич с курицей, беконом и овощами', 'Սենդվիչ հավով, բեկոնով և բանջարեղենով', 680, '550e8400-e29b-41d4-a716-446655440005', 'Сэндвичи', 'https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800&h=800&fit=crop',
+   '[]'::jsonb,
+   '{"extras": ["Без лука", "Без помидоров", "Дополнительный соус"]}'::jsonb,
+   '{"caffeine": 0, "calories": 520, "proteins": 32, "fats": 22, "carbs": 45}'::jsonb,
+   ARRAY['Хлеб', 'Куриная грудка', 'Бекон', 'Салат', 'Помидор', 'Майонез'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440023', 'Сэндвич с авокадо', 'Ավոկադոյով սենդվիչ', 'Сэндвич с авокадо и овощами', 'Սենդվիչ ավոկադոյով և բանջարեղենով', 520, '550e8400-e29b-41d4-a716-446655440005', 'Сэндвичи', 'https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800&h=800&fit=crop',
+   '[]'::jsonb,
+   '{"extras": ["Дополнительный авокадо", "Сыр", "Яйцо"]}'::jsonb,
+   '{"caffeine": 0, "calories": 380, "proteins": 12, "fats": 18, "carbs": 42}'::jsonb,
+   ARRAY['Хлеб', 'Авокадо', 'Салат', 'Помидор', 'Огурец'],
+   true, false, NULL),
+
+  -- Smoothies
+  ('660e8400-e29b-41d4-a716-446655440024', 'Ягодный смузи', 'Հատապտղային սմուզի', 'Смузи из смеси ягод', 'Հատապտուղների խառնուրդից սմուզի', 420, '550e8400-e29b-41d4-a716-446655440006', 'Смузи', 'https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "350 мл", "price": 420, "price_difference": 0}, {"label": "L", "volume": "450 мл", "price": 500, "price_difference": 80}]'::jsonb,
+   '{"extras": ["Протеин", "Мед", "Орехи"]}'::jsonb,
+   '{"caffeine": 0, "calories": 180, "proteins": 3, "fats": 1, "carbs": 42}'::jsonb,
+   ARRAY['Клубника', 'Малина', 'Черника', 'Бананы', 'Йогурт'],
+   true, true, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440025', 'Банановый смузи', 'Բանանի սմուզի', 'Смузи с бананом и молоком', 'Բանանով և կաթով սմուզի', 380, '550e8400-e29b-41d4-a716-446655440006', 'Смузи', 'https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "350 мл", "price": 380, "price_difference": 0}, {"label": "L", "volume": "450 мл", "price": 450, "price_difference": 70}]'::jsonb,
+   '{"milk": ["Обычное", "Обезжиренное", "Соевое", "Овсяное"], "extras": ["Мед", "Орехи", "Протеин"]}'::jsonb,
+   '{"caffeine": 0, "calories": 220, "proteins": 8, "fats": 4, "carbs": 45}'::jsonb,
+   ARRAY['Бананы', 'Молоко', 'Мед'],
+   true, false, NULL),
+
+  -- Cold drinks
+  ('660e8400-e29b-41d4-a716-446655440026', 'Лимонад', 'Լիմոնադ', 'Освежающий лимонад', 'Զովացնող լիմոնադ', 280, '550e8400-e29b-41d4-a716-446655440007', 'Холодные напитки', 'https://images.unsplash.com/photo-1523677011783-c91d1bbe2a9f?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "350 мл", "price": 280, "price_difference": 0}, {"label": "L", "volume": "450 мл", "price": 340, "price_difference": 60}]'::jsonb,
+   '{"extras": ["Мята", "Ягоды", "Лед"]}'::jsonb,
+   '{"caffeine": 0, "calories": 120, "proteins": 0, "fats": 0, "carbs": 30}'::jsonb,
+   ARRAY['Лимон', 'Сахар', 'Вода', 'Лед'],
+   true, false, NULL),
+
+  ('660e8400-e29b-41d4-a716-446655440027', 'Мохито', 'Մոխիտո', 'Освежающий мохито', 'Զովացնող մոխիտո', 320, '550e8400-e29b-41d4-a716-446655440007', 'Холодные напитки', 'https://images.unsplash.com/photo-1523677011783-c91d1bbe2a9f?w=800&h=800&fit=crop',
+   '[{"label": "M", "volume": "350 мл", "price": 320, "price_difference": 0}, {"label": "L", "volume": "450 мл", "price": 380, "price_difference": 60}]'::jsonb,
+   '{"extras": ["Дополнительная мята", "Лайм"]}'::jsonb,
+   '{"caffeine": 0, "calories": 80, "proteins": 0, "fats": 0, "carbs": 20}'::jsonb,
+   ARRAY['Лайм', 'Мята', 'Содовая', 'Лед'],
+   true, true, NULL)
+ON CONFLICT (id) DO UPDATE SET
+  name = EXCLUDED.name,
+  name_hy = EXCLUDED.name_hy,
+  description = EXCLUDED.description,
+  description_hy = EXCLUDED.description_hy,
+  price = EXCLUDED.price,
+  category_id = EXCLUDED.category_id,
+  category_name = EXCLUDED.category_name,
+  image_url = EXCLUDED.image_url,
+  sizes = EXCLUDED.sizes,
+  customizations = EXCLUDED.customizations,
+  nutritional_info = EXCLUDED.nutritional_info,
+  composition = EXCLUDED.composition,
+  is_active = EXCLUDED.is_active,
+  is_featured = EXCLUDED.is_featured;
+

@@ -1,0 +1,76 @@
+{
+  "common": {
+    "all": "Все",
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "close": "Закрыть"
+  },
+  "home": {
+    "forYou": "для тебя",
+    "newItems": "новинки",
+    "worthTrying": "стоит попробовать",
+    "noProducts": "Нет продуктов в этой категории",
+    "location": "Послома Плейс • до 10:00"
+  },
+  "cart": {
+    "title": "Корзина",
+    "empty": "Корзина пуста",
+    "total": "Итого",
+    "checkout": "Оформить заказ",
+    "browseMenu": "Посмотреть меню",
+    "items": "товаров",
+    "item": "товар",
+    "proceedToCheckout": "Перейти к оформлению"
+  },
+  "product": {
+    "addToCart": "Добавить в корзину",
+    "nutritionalInfo": "Пищевая ценность",
+    "composition": "Состав",
+    "size": "Размер",
+    "customizations": "Дополнения",
+    "caffeine": "кофеин",
+    "calories": "энергия",
+    "proteins": "белки",
+    "fats": "жиры",
+    "carbs": "углеводы",
+    "ingredients": "Ингредиенты",
+    "icedVersion": "Версия со льдом",
+    "healthyAddons": "Полезные добавки",
+    "cheeseFoam": "Сырная пена и мусс",
+    "mg": "мг",
+    "kcal": "ккал",
+    "g": "г"
+  },
+  "checkout": {
+    "title": "Оформление заказа",
+    "pickup": "Самовывоз",
+    "paymentMethod": "Способ оплаты",
+    "placeOrder": "Разместить заказ"
+  },
+  "profile": {
+    "title": "Профиль",
+    "orders": "Заказы",
+    "settings": "Настройки",
+    "logout": "Выйти",
+    "signIn": "Войти",
+    "signInPrompt": "Пожалуйста, войдите, чтобы просмотреть свой профиль",
+    "logoutConfirm": "Вы уверены, что хотите выйти?"
+  },
+  "orders": {
+    "title": "История заказов",
+    "noOrders": "У вас пока нет заказов",
+    "status": {
+      "pending": "Ожидает",
+      "confirmed": "Подтвержден",
+      "preparing": "Готовится",
+      "ready": "Готов",
+      "completed": "Завершен",
+      "cancelled": "Отменен"
+    }
+  }
+}
+
